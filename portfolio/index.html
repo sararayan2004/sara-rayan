@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سارة ريان | Sara Rayan</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+/* =================== المحتوى: عدّلي من هنا فقط =================== */
+const PHOTO = "images/photo.jpg";
+const LINKEDIN = "https://www.linkedin.com/in/sara-rayan-8801b0455/";
+const CONTENT = {
+ ar: {
+  other:"English", name:"سارة ريان", title:"متدربة في تحليل البيانات وذكاء الأعمال",
+  nav:["نبذة عني","المهارات","التعليم","المشاريع","التواصل"],
+  about:"خريجة تكنولوجيا معلومات من جامعة الأقصى (2026)، ومتدربة في تحليل البيانات وذكاء الأعمال. يجذبني تنظيف البيانات وتحليلها، ومهتمة بلوحات المعلومات وأتطلع لتعلّم بنائها. أسعى لإتقان تحليل البيانات باحترافية والانضمام إلى فريق كمحللة بيانات.",
+  skills:["تنظيف البيانات","Excel المتقدم","SQL","Python","حل المشكلات","العمل ضمن فريق"],
+  h:{journey:"رحلة التعلم",edu:"التعليم",course:"الدورات",lang:"اللغات",projects:"المشاريع",contact:"تواصلي معي"},
+  contact:"تواصل معي", top:"للأعلى", all:"الكل", soon:"قريباً", soonText:"مشروع قيد الإعداد.", link:"عرض المشروع",
+  journey:[["الآن","أطوّر مهاراتي في تنظيف البيانات وتحليلها."],["التالي","تعلّم بناء لوحات المعلومات (Dashboards)."],["الهدف","إتقان تحليل البيانات والعمل كمحللة بيانات."]],
+  edu:["بكالوريوس تكنولوجيا المعلومات","جامعة الأقصى، تموز 2026"],
+  course:["دورة في تحليل البيانات","40 ساعة، [اسم الجهة]"],
+  lang:"العربية، الإنجليزية"
+ },
+ en: {
+  other:"العربية", name:"Sara Rayan", title:"Data Analysis & BI Trainee",
+  nav:["About","Skills","Education","Projects","Contact"],
+  about:"Information Technology graduate from Al-Aqsa University (2026) and a Data Analysis & BI trainee. I enjoy cleaning and analyzing data, and I’m keen to learn how to build dashboards. My goal is to master data analysis and join a team as a data analyst.",
+  skills:["Data Cleaning","Advanced Excel","SQL","Python","Problem solving","Teamwork"],
+  h:{journey:"Learning journey",edu:"Education",course:"Courses",lang:"Languages",projects:"Projects",contact:"Get in touch"},
+  contact:"Contact me", top:"Back to top", all:"All", soon:"Coming soon", soonText:"This project is in progress.", link:"View project",
+  journey:[["Now","Building my data cleaning and analysis skills."],["Next","Learning to build dashboards."],["Goal","Mastering data analysis and working as a data analyst."]],
+  edu:["Bachelor’s in Information Technology","Al-Aqsa University, July 2026"],
+  course:["Data Analysis course","40 hours, [Provider name]"],
+  lang:"Arabic, English"
+ }
+};
+/* المشاريع: عند إنجاز مشروع احذفي soon:true وأضيفي التفاصيل، مثال:
+{cat:"SQL", image:"images/project1.jpg", link:"https://...",
+ ar:{title:"", problem:"", data:"", tools:"", steps:"", results:"", advice:""},
+ en:{title:"", problem:"", data:"", tools:"", steps:"", results:"", advice:""}} */
+const CATS = ["Data Cleaning","SQL","Advanced Excel","Tableau","Power BI"];
+const PROJECTS = CATS.map(c => ({cat:c, soon:true}));
+const FIELDS = {ar:{problem:"المشكلة",data:"البيانات",tools:"الأدوات",steps:"الخطوات",results:"أهم النتائج",advice:"التوصية"},
+ en:{problem:"Problem",data:"Data",tools:"Tools",steps:"Steps",results:"Key results",advice:"Recommendation"}};
+/* ======================== نهاية المحتوى ======================== */
+</script>
+<style>
+:root{--navy:#0F2A43;--teal:#14B8A6;--bg:#F1F5F9;--ink:#1E293B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+.wrap{max-width:900px;margin:auto;padding:0 20px}
+nav{background:#fff;border-bottom:1px solid #dbe3ec}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 18px;padding-top:12px;padding-bottom:12px;align-items:center}
+a{color:var(--navy)}
+nav a{text-decoration:none}
+button{font:inherit;cursor:pointer;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;padding:4px 14px}
+button[aria-pressed=true]{background:var(--navy);color:#fff}
+#lang{margin-inline-start:auto}
+header{display:flex;flex-wrap:wrap;gap:28px;align-items:center;padding-top:48px;padding-bottom:32px}
+.photo{width:150px;height:150px;border-radius:50%;background:var(--navy);color:#fff;border:5px solid var(--teal);display:grid;place-items:center;font-size:42px;font-weight:700;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+h1{font-size:2.4rem;color:var(--navy);line-height:1.4}
+h2{color:var(--navy);font-size:1.4rem;margin-bottom:14px;border-inline-start:5px solid var(--teal);padding-inline-start:12px}
+.btn{display:inline-block;background:var(--navy);color:#fff;border-radius:8px;padding:8px 22px;text-decoration:none;margin-top:12px}
+section{padding-top:28px;padding-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:#fff;border:1px solid var(--teal);border-radius:20px;padding:4px 16px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:#fff;border:1px solid #dbe3ec;border-radius:12px;padding:18px;overflow-wrap:anywhere}
+.card img{max-width:100%;border-radius:8px}
+#filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+footer{text-align:center;padding:32px 20px}
+</style>
+</head>
+<body id="top">
+<nav><div class="wrap"><span id="nav" style="display:contents"></span><button id="lang"></button></div></nav>
+<main id="main"></main>
+<footer><a href="#top" id="up"></a></footer>
+<script>
+let lang = "ar", filter = "all";
+const $ = id => document.getElementById(id);
+const sec = (id, title, body) => `<section class="wrap" id="${id}"><h2>${title}</h2>${body}</section>`;
+const card = (t, s) => `<div class="card"><h3>${t}</h3><p>${s}</p></div>`;
+function project(p, t){
+  if (p.soon) return card(p.cat, `<strong>${t.soon}</strong><br>${t.soonText}`);
+  const d = p[lang];
+  return `<div class="card">${p.image ? `<img src="${p.image}" alt="${d.title}">` : ""}<h3>${d.title}</h3>` +
+    Object.entries(FIELDS[lang]).map(([k, l]) => `<p><strong>${l}:</strong> ${d[k]}</p>`).join("") +
+    (p.link ? `<a href="${p.link}" target="_blank" rel="noopener">${t.link}</a>` : "") + `</div>`;
+}
+function render(){
+  const t = CONTENT[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  $("nav").innerHTML = ["about","skills","edu","projects","contact"].map((id, i) => `<a href="#${id}">${t.nav[i]}</a>`).join("");
+  $("lang").textContent = t.other;
+  $("up").textContent = "↑ " + t.top;
+  $("main").innerHTML =
+    `<header class="wrap"><div class="photo">SR</div><div><h1>${t.name}</h1><p>${t.title}</p><a class="btn" href="#contact">${t.contact}</a></div></header>` +
+    sec("about", t.nav[0], `<p>${t.about}</p>`) +
+    sec("skills", t.nav[1], `<div class="chips">${t.skills.map(s => `<span>${s}</span>`).join("")}</div>`) +
+    sec("journey", t.h.journey, `<div class="grid">${t.journey.map(j => card(...j)).join("")}</div>`) +
+    sec("edu", t.h.edu, card(...t.edu)) +
+    sec("course", t.h.course, card(...t.course)) +
+    sec("langs", t.h.lang, `<p>${t.lang}</p>`) +
+    sec("projects", t.h.projects, `<div id="filters">${["all", ...CATS].map(c => `<button data-c="${c}" aria-pressed="${c === filter}">${c === "all" ? t.all : c}</button>`).join("")}</div><div class="grid">${PROJECTS.filter(p => filter === "all" || p.cat === filter).map(p => project(p, t)).join("")}</div>`) +
+    sec("contact", t.h.contact, `<a class="btn" href="${LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>`);
+  const img = new Image();
+  img.alt = t.name;
+  img.onload = () => document.querySelector(".photo").replaceChildren(img);
+  img.src = PHOTO;
+  document.querySelectorAll("#filters button").forEach(b => b.onclick = () => {
+    filter = b.dataset.c; render(); $("projects").scrollIntoView();
+  });
+}
+$("lang").onclick = () => { lang = lang === "ar" ? "en" : "ar"; render(); };
+render();
+</script>
+</body>
+</html>
